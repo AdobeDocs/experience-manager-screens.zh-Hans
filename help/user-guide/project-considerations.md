@@ -111,7 +111,7 @@ I/O基于感测受众邻近度驱动有条件地播放内容。 例如，当传�
 
 ### 关于项目适用范围的注意事项
 
->[!VIDEO](https://video.tv.adobe.com/v/28380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507225?captions=chi_hans)
 
 *了解内容策略、I/O层、资产类型和受众分段。 阅读日部件、业务运营要求和站点准备情况注意事项。*
 

@@ -586,7 +586,7 @@ public class MyCustomHandler extends AbstractResourceHandler {
 
 以下视频介绍了已完成的组件以及如何将其添加到序列渠道。 然后，该渠道会添加到位置显示中，并最终分配给Screens播放器。
 
->[!VIDEO](https://video.tv.adobe.com/v/22385?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507030?captions=chi_hans&quaity=9)
 
 ## 自定义组件嵌入其他页面或片段的其他注意事项 {#additional-considerations}
 
