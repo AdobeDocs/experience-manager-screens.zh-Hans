@@ -82,7 +82,7 @@ ht-degree: 0%
 
 ### 项目注意事项
 
->[!VIDEO](https://video.tv.adobe.com/v/28383)
+>[!VIDEO](https://video.tv.adobe.com/v/3507268?captions=chi_hans)
 
 *了解如何解决硬件、软件和连接问题。 探索现场支持的成本估算和框架。*
 

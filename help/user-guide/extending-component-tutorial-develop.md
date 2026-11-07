@@ -533,7 +533,7 @@ AEM Screens组件在编辑模式与预览/生产模式中的呈现方式有所�
 
 以下视频介绍了已完成的组件以及如何将其添加到序列渠道。 然后，该渠道会添加到位置显示中，并最终分配给Screens播放器。
 
->[!VIDEO](https://video.tv.adobe.com/v/22414?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507021?captions=chi_hans&quaity=9)
 
 ## 完成的代码 {#finished-code}
 
